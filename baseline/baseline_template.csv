@@ -1,0 +1,9 @@
+id,year,lon,lat,true_label,true_class_name,notes
+1,2022,116.708056,-1.158611,1,Vegetasi,CONTOH_GANTI_DENGAN_HASIL_DIGITASI_MANUAL
+2,2022,116.695000,-1.148000,1,Vegetasi,CONTOH_Hutan_atau_kebun_sebelum_pembangunan
+3,2022,116.701500,-1.162000,2,Lahan Terbuka,CONTOH_Tanah_bukaan_awal
+4,2022,116.689000,-1.170000,3,Lahan Terbangun,CONTOH_Bangunan_eksisting_sekitar_koridor
+5,2026,116.708056,-1.158611,3,Lahan Terbangun,CONTOH_Area_runway_atau_terminal_Bandara_Nusantara
+6,2026,116.712000,-1.156500,3,Lahan Terbangun,CONTOH_Apron_atau_gedung_bandara
+7,2026,116.702500,-1.153000,2,Lahan Terbuka,CONTOH_Lahan_konstruksi_tanah_terbuka
+8,2026,116.690000,-1.145000,1,Vegetasi,CONTOH_Area_vegetasi_yang_masih_bertahan
