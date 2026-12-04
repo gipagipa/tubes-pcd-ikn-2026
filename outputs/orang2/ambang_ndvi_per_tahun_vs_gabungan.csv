@@ -1,0 +1,5 @@
+Tahun,Ambang,T_NDVI,Vegetasi (ha),IoU vegetasi vs SCL,Presisi,Recall
+2022,Otsu per tahun,0.6328,2284.15,0.9231,0.9999,0.9232
+2022,Otsu gabungan 2022+2026,0.5022,2421.73,0.9727,0.998,0.9746
+2026,Otsu per tahun,0.4447,1610.0,0.9421,0.9812,0.9594
+2026,Otsu gabungan 2022+2026,0.5022,1519.31,0.9104,0.9919,0.9172

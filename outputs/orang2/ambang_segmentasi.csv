@@ -1,0 +1,4 @@
+Metode,T_NDVI (bersama),T_S pemisah (bersama),η Otsu skor pemisah
+M1 — Spektral NDBI,0.5022,-0.5075,0.5838
+M2 — Spektral Kemerahan,0.5022,0.2865,0.5749
+M3 — Kemerahan + GLCM,0.5022,0.1145,0.6562

@@ -1,0 +1,6 @@
+Besaran,Jumlah patch uji,Selisih mutlak maks.
+matriks,600,0.0
+contrast,600,5.343281372915953e-12
+dissimilarity,600,1.5276668818842154e-13
+homogeneity,600,9.992007221626409e-16
+energy,600,7.840950111415168e-16

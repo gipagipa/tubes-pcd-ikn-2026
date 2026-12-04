@@ -1,0 +1,8 @@
+# Data citra mentah (disimpan di Google Drive bersama, bukan di Git)
+data/**/*.tif
+data/**/*.tiff
+
+# Lingkungan Python lokal
+.venv/
+__pycache__/
+.ipynb_checkpoints/

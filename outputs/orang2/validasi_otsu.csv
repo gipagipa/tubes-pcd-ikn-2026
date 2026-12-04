@@ -1,0 +1,7 @@
+Data uji,Ambang (scratch),Ambang (skimage),Selisih mutlak,Lebar 1 bin,eta
+Sintetis bimodal,1.922698,1.922698,0.0,0.049119,0.803
+Sintetis seragam,0.498045,0.498045,0.0,0.003906,0.7499
+NDVI 2022 (daratan valid),0.632751,0.632751,0.0,0.003715,0.728
+NDBI 2022 (daratan valid),-0.236346,-0.236346,0.0,0.004685,0.5744
+NDVI 2026 (daratan valid),0.444708,0.444708,0.0,0.00379,0.8373
+NDBI 2026 (daratan valid),-0.064408,-0.064408,0.0,0.004258,0.74
