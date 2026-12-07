@@ -37,7 +37,7 @@ Batas AOI tersimpan di [`aoi/aoi_IKN2.geojson`](aoi/aoi_IKN2.geojson) dan **tida
 
 | Anggota | Peran / PIC | Ruang Lingkup Pekerjaan (Kode & Laporan) |
 | :--- | :--- | :--- |
-| **Orang 1** *(Isi Nama & NIM)* | **Akuisisi Data, EDA, & Pra-pemrosesan (Sub-CPMK 2–6)** | Mengunduh citra Sentinel-2 L2A (2022 & 2026), melengkapi tabel metadata *scene*, pembacaan reflektans GeoTIFF, *resampling* kanal `B11` (20 m → 10 m), *cloud masking* (`SCL`), *water masking* (`NDWI`), serta *enhancement*/filter spasial + visualisasi *before–after*. |
+| **Orang 1** Giva Asilah & 11241034 | **Akuisisi Data, EDA, & Pra-pemrosesan (Sub-CPMK 2–6)** | Mengunduh citra Sentinel-2 L2A (2022 & 2026), melengkapi tabel metadata *scene*, pembacaan reflektans GeoTIFF, *resampling* kanal `B11` (20 m → 10 m), *cloud masking* (`SCL`), *water masking* (`NDWI`), serta *enhancement*/filter spasial + visualisasi *before–after*. |
 | **Orang 2** *(Isi Nama & NIM)* | **Indeks Spektral, Tekstur GLCM, & Segmentasi (Sub-CPMK 7–8)** | Menghitung indeks `NDVI` dan `NDBI`, mengekstrak fitur tekstur **GLCM** (*sliding window*), membangun segmentasi **Pipeline A (Spektral Saja)** vs **Pipeline B (Spektral + GLCM)**, serta pembersihan morfologi (*opening/closing/remove small objects*). |
 | **Orang 3** *(Isi Nama & NIM)* | **Baseline, Perhitungan Luas, & Evaluasi (Sub-CPMK 8–9)** | Menyusun **100–200 titik/poligon baseline** manual (2022 & 2026), menghitung luas kelas dalam hektare ($\text{piksel} \times 0{,}01\text{ ha}$), membuat peta transisi perubahan (2022 → 2026), menghitung *Confusion Matrix / Accuracy / F1-Score*, serta merapikan dokumentasi laporan & repository. |
 
@@ -49,8 +49,8 @@ Sesuai ketentuan akuisisi data (Bagian C Poin 3 Brief), lengkapi setiap kolom be
 
 | Tahun | Misi | ID Produk | Tanggal & Jam Akuisisi (UTC) | Level Pemrosesan | Persentase Awan di AOI (%) | Kanal yang Dipakai | Ukuran Piksel (Spasial) | Sistem Koordinat (CRS) |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- |
-| **2022** | Sentinel-2A/2B | *(isi ID produk, mis. S2A_MSIL2A_...)* | *(YYYY-MM-DD HH:MM:SS UTC)* | L2A | *(mis. < 5%)* | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m) | *(mis. EPSG:32750)* |
-| **2026** | Sentinel-2A/2B | *(isi ID produk, mis. S2B_MSIL2A_...)* | *(YYYY-MM-DD HH:MM:SS UTC)* | L2A | *(mis. < 5%)* | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m) | *(mis. EPSG:32750)* |
+| **2022** | Sentinel-2B | S2B_MSIL2A_20221128T022029_N0510_R003_T50MMD_20240802T071521 | 2022-11-28 02:20:29 UTC | L2A | Tile 42,67% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m) | EPSG:4326 |
+| **2026** | Sentinel-2A | S2A_MSIL2A_20261104T022121_N0513_R003_T50MMD_20261104T070309 | 2026-11-04 02:21:21 UTC | L2A | Tile 27,37% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m), 604×600 px | EPSG:4326 |
 
 ---
 
@@ -87,8 +87,8 @@ Tubes_IKN_PCD/
 ---
 
 ## 7. Tautan Pengumpulan
-- **Folder Google Drive (Dataset / Laporan / Video / Backup):** `https://drive.google.com/...` *(isi tautan Drive kelompok)*
-- **Repository GitHub:** `https://github.com/...` *(isi tautan GitHub jika digunakan)*
+- **Folder Google Drive**:(https://drive.google.com/drive/folders/1PVQo-qL8BRhjbeqXHGTGLakl5rsOuMUc?usp=sharing) *(isi tautan Drive kelompok)*
+- **Repository GitHub:** https://github.com/gipagipa/tubes-pcd-ikn-2026) 
 
 ---
 
