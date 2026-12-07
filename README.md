@@ -49,8 +49,8 @@ Sesuai ketentuan akuisisi data (Bagian C Poin 3 Brief), lengkapi setiap kolom be
 
 | Tahun | Misi | ID Produk | Tanggal & Jam Akuisisi (UTC) | Level Pemrosesan | Persentase Awan di AOI (%) | Kanal yang Dipakai | Ukuran Piksel (Spasial) | Sistem Koordinat (CRS) |
 | :---: | :--- | :--- | :--- | :---: | :---: | :--- | :--- | :--- |
-| **2022** | Sentinel-2B | S2B_MSIL2A_20221128T022029_N0510_R003_T50MMD_20240802T071521 | 2022-11-28 02:20:29 UTC | L2A | Tile 42,67% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m) | EPSG:4326 |
-| **2026** | Sentinel-2A | S2A_MSIL2A_20261104T022121_N0513_R003_T50MMD_20261104T070309 | 2026-11-04 02:21:21 UTC | L2A | Tile 27,37% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m), 604×600 px | EPSG:4326 |
+| **2022** | Sentinel-2B | S2B_MSIL2A_20221128T022029_N0510_R003_T50MMD_20240802T071521 | 2022-11-28 02:20:29 UTC | L2A | Tile 42,67% / AOI 22,98% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m) | EPSG:4326 |
+| **2026** | Sentinel-2A | S2A_MSIL2A_20261104T022121_N0513_R003_T50MMD_20261104T070309 | 2026-11-04 02:21:21 UTC | L2A | Tile 27,37% / AOI 25,83% | B02, B03, B04, B08, B11 (, SCL) | 10 m (B11: 20 m → 10 m), 604×600 px | EPSG:4326 |
 
 ---
 
@@ -87,8 +87,8 @@ Tubes_IKN_PCD/
 ---
 
 ## 7. Tautan Pengumpulan
-- **Folder Google Drive**:(https://drive.google.com/drive/folders/1PVQo-qL8BRhjbeqXHGTGLakl5rsOuMUc?usp=sharing) *(isi tautan Drive kelompok)*
-- **Repository GitHub:** https://github.com/gipagipa/tubes-pcd-ikn-2026) 
+- **Folder Google Drive**:https://drive.google.com/drive/folders/1PVQo-qL8BRhjbeqXHGTGLakl5rsOuMUc?usp=sharing
+- **Repository GitHub:https://github.com/gipagipa/tubes-pcd-ikn-2026
 
 ---
 
