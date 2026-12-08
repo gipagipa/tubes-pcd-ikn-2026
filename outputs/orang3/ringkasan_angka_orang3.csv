@@ -1,0 +1,11 @@
+,Nilai
+Metode final,"M2 — Spektral Kemerahan (sementara, baseline belum ada)"
+Titik baseline berlabel,0
+"Area pembanding (valid 2022 & 2026, ha)",2206.08
+Kode rantai vs OpenCV (objek tidak cocok),0
+Metrik vs scikit-learn (selisih maks.),7.771561172376096e-16
+Vegetasi 2022 → 2026 (ha),2091.39 → 1318.02 (-773.37)
+Lahan Terbuka 2022 → 2026 (ha),89.49 → 655.51 (+566.02)
+Lahan Terbangun 2022 → 2026 (ha),25.20 → 232.55 (+207.35)
+Vegetasi → Lahan Terbuka (ha),602.69
+Vegetasi → Lahan Terbangun (ha),199.21

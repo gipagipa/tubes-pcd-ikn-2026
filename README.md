@@ -61,13 +61,18 @@ Tubes_IKN_PCD/
 ├── aoi/
 │   └── aoi_IKN2.geojson                          # Batas geografis AOI (6 x 6 km)
 ├── baseline/
-│   └── baseline_template.csv                     # Template 100-200 titik validasi manual
+│   ├── baseline_template.csv                     # Template format titik validasi (contoh)
+│   ├── baseline_kandidat.csv / .kml / .geojson   # 180 titik kandidat berstrata untuk ditafsirkan (Orang 3)
+│   ├── baseline_points.csv                       # Hasil label Google Earth (dibaca notebook Orang 2 & 3)
+│   └── README_BASELINE.md                        # Panduan pelabelan, desain sampel, keterbatasan
 ├── data/
 │   ├── README_DATA.md                            # Panduan unduh & penamaan file GeoTIFF
 │   ├── 2022/                                     # GeoTIFF kanal B02, B03, B04, B08, B11, (SCL) tahun 2022
 │   └── 2026/                                     # GeoTIFF kanal B02, B03, B04, B08, B11, (SCL) tahun 2026
 ├── notebooks/
-│   └── Tubes_PCD_Topik7_IKN_Template.ipynb       # Notebook pipeline lengkap (Orang 1, 2, 3)
+│   ├── Tubes_PCD_Topik7_IKN_Template.ipynb       # Notebook pipeline lengkap (Orang 1, 2, 3)
+│   ├── Orang2_Segmentasi_Fitur.ipynb             # Tahap 4-5: indeks, Otsu & GLCM from scratch, segmentasi, fitur
+│   └── Orang3_Kontur_Luas_Evaluasi.ipynb         # Tahap 6-7: luas, change detection, kode rantai, evaluasi, galat
 ├── outputs/                                      # Hasil gambar PNG, tabel CSV, & laporan PDF
 └── README.md                                     # Dokumentasi utama proyek
 ```
@@ -76,7 +81,7 @@ Tubes_IKN_PCD/
 
 ## 6. Cara Menjalankan Notebook
 1. Siapkan data GeoTIFF di `data/2022/` dan `data/2026/` mengikuti panduan [`data/README_DATA.md`](data/README_DATA.md). *(Jika data GeoTIFF belum tersedia, Notebook tetap dapat dijalankan dalam **mode simulasi sintetis** untuk pengujian awal).*
-2. Lengkapi titik validasi manual sebanyak 100–200 titik di [`baseline/baseline_template.csv`](baseline/baseline_template.csv) (atau simpan sebagai `baseline_points.csv`).
+2. Beri label 180 titik kandidat di [`baseline/baseline_kandidat.csv`](baseline/baseline_kandidat.csv) lewat Google Earth, lalu simpan sebagai `baseline/baseline_points.csv` (panduan: [`baseline/README_BASELINE.md`](baseline/README_BASELINE.md)).
 3. Buka [`notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb`](notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb) di Google Colab atau Jupyter lokal.
 4. Instal pustaka pendukung bila menjalankan di Google Colab:
    ```bash

@@ -1,0 +1,5 @@
+**(1) Klaim:** lahan terbangun di Kawasan Bandara Nusantara bertambah dari 25,2 ha (2022) menjadi 232,6 ha (2026), naik 207,4 ha. **Bukti:** tabel luas pada area pembanding 2.206,1 ha yang terlihat di kedua tahun dan peta transisi (`04_peta_perubahan_2022_2026.png`). **Batasan:** akurasi peta belum dapat dinyatakan karena baseline Google Earth belum tersedia; 39,1 % AOI tertutup air/awan pada salah satu tahun sehingga tidak dihitung.
+
+**(2) Klaim:** 801,9 ha vegetasi berubah menjadi non-vegetasi, terdiri atas 602,7 ha menjadi lahan terbuka dan 199,2 ha menjadi lahan terbangun; lahan terbuka berubah dari 89,5 ha menjadi 655,5 ha. **Bukti:** matriks transisi 3×3 (`matriks_transisi_M2.csv`). **Batasan:** perbandingan pasca-klasifikasi menjumlahkan galat kedua peta, dan citra 2022 (November) dan 2026 (November) diambil saat awan masih tinggi (AOI 23–26 %).
+
+**(3) Klaim:** efek GLCM terhadap pemisahan lahan terbuka vs terbangun *belum dapat dinyatakan*. **Bukti:** menunggu `baseline/baseline_points.csv`. **Batasan:** tanpa baseline, perbandingan M1–M3 hanya berupa kesepakatan antar-peta (Orang 2, `kesepakatan_antar_metode.csv`), bukan akurasi.
