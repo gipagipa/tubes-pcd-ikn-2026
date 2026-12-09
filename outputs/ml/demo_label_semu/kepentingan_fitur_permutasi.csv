@@ -1,0 +1,7 @@
+Kelompok fitur,Penurunan Akurasi Keseluruhan (rerata),Penurunan Rerata IoU terbuka & terbangun (rerata),Penurunan Akurasi Keseluruhan (sd),Penurunan Rerata IoU terbuka & terbangun (sd)
+Kemerahan,0.2125,0.4752,0.006,0.0102
+NDVI,0.0695,0.0972,0.0042,0.0065
+NDBI,0.0225,0.0656,0.0026,0.0068
+Kanal reflektans (5),0.0216,0.0656,0.0022,0.0056
+Tekstur GLCM (4),0.0135,0.0276,0.0021,0.0042
+NDWI,0.0017,0.0053,0.001,0.0017

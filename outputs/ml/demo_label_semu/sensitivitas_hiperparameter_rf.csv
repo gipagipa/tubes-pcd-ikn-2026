@@ -1,0 +1,9 @@
+n_estimators,min_samples_leaf,max_features,Dipakai,Akurasi Keseluruhan,Rerata IoU terbuka & terbangun
+100,1,sqrt,,0.9791,0.9457
+100,1,semua (13),,0.9795,0.9473
+100,5,sqrt,,0.978,0.9433
+100,5,semua (13),,0.9762,0.9379
+500,1,sqrt,ya,0.9791,0.9478
+500,1,semua (13),,0.978,0.9429
+500,5,sqrt,,0.9769,0.9412
+500,5,semua (13),,0.9755,0.9351

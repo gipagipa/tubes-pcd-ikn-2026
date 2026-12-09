@@ -72,8 +72,10 @@ Tubes_IKN_PCD/
 ├── notebooks/
 │   ├── Tubes_PCD_Topik7_IKN_Template.ipynb       # Notebook pipeline lengkap (Orang 1, 2, 3)
 │   ├── Orang2_Segmentasi_Fitur.ipynb             # Tahap 4-5: indeks, Otsu & GLCM from scratch, segmentasi, fitur
-│   └── Orang3_Kontur_Luas_Evaluasi.ipynb         # Tahap 6-7: luas, change detection, kode rantai, evaluasi, galat
+│   ├── Orang3_Kontur_Luas_Evaluasi.ipynb         # Tahap 6-7: luas, change detection, kode rantai, evaluasi, galat
+│   └── ML_RandomForest_Bonus.ipynb               # Bonus ML: Random Forest, validasi silang per blok wilayah 600 m
 ├── outputs/                                      # Hasil gambar PNG, tabel CSV, & laporan PDF
+│   └── ml/                                       # Hasil bonus ML (subfolder demo_label_semu/ = mode demo, bukan untuk laporan)
 └── README.md                                     # Dokumentasi utama proyek
 ```
 
@@ -88,6 +90,7 @@ Tubes_IKN_PCD/
    pip install rasterio scikit-image opencv-python scikit-learn pandas matplotlib
    ```
 5. Jalankan seluruh sel secara berurutan. Semua hasil gambar dan ringkasan tabel akan tersimpan otomatis di folder `outputs/`.
+6. *(Bonus ML)* Setelah notebook Orang 2 dijalankan, jalankan [`notebooks/ML_RandomForest_Bonus.ipynb`](notebooks/ML_RandomForest_Bonus.ipynb). Selama `baseline/baseline_points.csv` belum berisi ≥ 60 titik berlabel, notebook berjalan dalam **mode demo** (label semu dari konsensus M1–M3; hasil di `outputs/ml/demo_label_semu/`, **tidak untuk laporan**). Setelah baseline terisi, jalankan ulang; hasil resmi tersimpan di `outputs/ml/`.
 
 ---
 
