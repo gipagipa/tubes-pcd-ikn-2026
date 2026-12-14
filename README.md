@@ -63,7 +63,9 @@ Tubes_IKN_PCD/
 ├── baseline/
 │   ├── baseline_template.csv                     # Template format titik validasi (contoh)
 │   ├── baseline_kandidat.csv / .kml / .geojson   # 180 titik kandidat berstrata untuk ditafsirkan (Orang 3)
-│   ├── baseline_points.csv                       # Hasil label Google Earth (dibaca notebook Orang 2 & 3)
+│   ├── baseline_points.csv                       # 171 titik berlabel (dibaca notebook Orang 1, 2, 3 & ML)
+│   ├── baseline_usulan_ai.csv                    # Usulan label AI + keyakinan & alasan (tidak dibaca notebook)
+│   ├── alat_label_baseline.html                  # Alat verifikasi label di browser (citra Esri Wayback)
 │   └── README_BASELINE.md                        # Panduan pelabelan, desain sampel, keterbatasan
 ├── data/
 │   ├── README_DATA.md                            # Panduan unduh & penamaan file GeoTIFF
@@ -84,7 +86,7 @@ Tubes_IKN_PCD/
 ## 6. Cara Menjalankan Notebook
 1. Siapkan data GeoTIFF di `data/2022/` dan `data/2026/` mengikuti panduan [`data/README_DATA.md`](data/README_DATA.md). *(Jika data GeoTIFF belum tersedia, Notebook tetap dapat dijalankan dalam **mode simulasi sintetis** untuk pengujian awal).*
 2. Beri label 180 titik kandidat di [`baseline/baseline_kandidat.csv`](baseline/baseline_kandidat.csv) lewat Google Earth, lalu simpan sebagai `baseline/baseline_points.csv` (panduan: [`baseline/README_BASELINE.md`](baseline/README_BASELINE.md)).
-3. Buka [`notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb`](notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb) di Google Colab atau Jupyter lokal.
+3. Buka [`notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb`](notebooks/Tubes_PCD_Topik7_IKN_Template.ipynb) di Google Colab atau Jupyter lokal. Jupyter lokal butuh **Python ≥ 3.9** (anotasi tipe `tuple[int, int]`); hasil di repo dijalankan dengan Python 3.10, rasterio 1.4.4, scikit-image 0.25.2, scikit-learn 1.7.2, numpy 2.2.6, pandas 2.3.3, opencv-python 5.1.0, matplotlib 3.10.9. Urutan: Template (Orang 1) → Orang 2 → Orang 3 → ML.
 4. Instal pustaka pendukung bila menjalankan di Google Colab:
    ```bash
    pip install rasterio scikit-image opencv-python scikit-learn pandas matplotlib

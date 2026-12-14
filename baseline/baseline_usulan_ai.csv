@@ -1,0 +1,181 @@
+id,year,lon,lat,usulan_label,usulan_kelas,keyakinan,catatan
+1,2022,116.68447,-1.131705,1,Vegetasi,rendah,Esri Wayback: hutan; hanya ada citra 2020-02 (tidak ada sesudahnya); keyakinan rendah
+2,2022,116.720051,-1.132423,1,Vegetasi,rendah,Esri Wayback: vegetasi tepi air di 2020; citra 2025-05 berawan; keyakinan rendah
+3,2022,116.721848,-1.133142,2,Lahan Terbuka,rendah,Esri Wayback: tanggul/jalan terang di atas air (2020); tidak jelas diperkeras atau tidak; 2025 berawan; keyakinan rendah
+4,2022,116.719781,-1.133232,1,Vegetasi,rendah,Esri Wayback: vegetasi di 2020; di 2025-05 sudah jadi genangan/kolam; kondisi Nov 2022 tidak diketahui; keyakinan rendah
+5,2022,116.720231,-1.133232,1,Vegetasi,rendah,Esri Wayback: vegetasi di 2020; di 2025-05 sudah jadi badan air dengan bangunan; kondisi 2022 tidak diketahui; keyakinan rendah
+6,2022,116.720321,-1.133861,1,Vegetasi,sedang,Esri Wayback: rumput/semak di 2020 dan 2025; keyakinan sedang
+7,2022,116.721039,-1.133951,2,Lahan Terbuka,rendah,Esri Wayback: jalan tanah/tanah kupasan di 2020; diperkeras di 2025; kondisi 2022 tidak diketahui; keyakinan rendah
+8,2022,116.722118,-1.13404,1,Vegetasi,rendah,Esri Wayback: semak tepi air di 2020; 2025 berawan; keyakinan rendah
+9,2022,116.710707,-1.1344,1,Vegetasi,rendah,Esri Wayback: vegetasi tepi air; hanya citra 2020; keyakinan rendah
+10,2022,116.72086,-1.13449,2,Lahan Terbuka,rendah,Esri Wayback: tepi jalan tanah di 2020; di 2025 sudah perkerasan + bangunan; keyakinan rendah
+11,2022,116.722118,-1.13449,1,Vegetasi,rendah,Esri Wayback: semak/kebun muda di 2020; 2025 berkabut; keyakinan rendah
+12,2022,116.704148,-1.134759,1,Vegetasi,rendah,Esri Wayback: vegetasi; hanya citra 2020; keyakinan rendah
+13,2022,116.722028,-1.134939,1,Vegetasi,rendah,Esri Wayback: vegetasi dekat bercak tanah di 2020; 2025 berkabut/air; keyakinan rendah
+14,2022,116.720051,-1.135747,1,Vegetasi,rendah,Esri Wayback: vegetasi di 2020; 2025 gelap; keyakinan rendah
+15,2022,116.71466,-1.136107,1,Vegetasi,rendah,Esri Wayback: vegetasi; hanya citra 2020; keyakinan rendah
+16,2022,116.723555,-1.137185,1,Vegetasi,rendah,"Esri Wayback: vegetasi di 2020; 2025 berawan, ada jalan melengkung di dekatnya; keyakinan rendah"
+17,2022,116.723915,-1.137275,1,Vegetasi,rendah,"Esri Wayback: vegetasi di 2020; 2025 berawan, ada jalan melengkung di dekatnya; keyakinan rendah"
+18,2022,116.724004,-1.138083,1,Vegetasi,rendah,Esri Wayback: semak di samping jalan pada 2020; 2025 berawan; keyakinan rendah
+19,2022,116.702261,-1.138712,1,Vegetasi,rendah,Esri Wayback: semak/rumput; hanya citra 2020; keyakinan rendah
+20,2022,116.716816,-1.139251,2,Lahan Terbuka,rendah,Esri Wayback: gosong pasir di tepi air (2020); 2025 tergenang; bergantung muka air; keyakinan rendah
+21,2022,116.720141,-1.140239,1,Vegetasi,sedang,"Esri Wayback: semak di 2020, vegetasi rapat di 2025; keyakinan sedang"
+22,2022,116.711605,-1.140778,1,Vegetasi,rendah,Esri Wayback: tajuk pohon/rumput; hanya citra 2020; keyakinan rendah
+23,2022,116.692737,-1.140958,1,Vegetasi,sedang,Esri Wayback: kebun; hanya citra 2020; keyakinan sedang
+24,2022,116.725442,-1.141138,1,Vegetasi,ragu,"Esri Wayback: 2020 jalur tanah oranye, 2023-04 rumput dengan bercak gelap; keyakinan ragu"
+25,2022,116.694444,-1.141587,1,Vegetasi,sedang,Esri Wayback: vegetasi rapat; hanya citra 2020; keyakinan sedang
+26,2022,116.710078,-1.141677,1,Vegetasi,rendah,Esri Wayback: vegetasi dekat air; hanya citra 2020; keyakinan rendah
+27,2022,116.689322,-1.142216,1,Vegetasi,sedang,Esri Wayback: vegetasi rapat; hanya citra 2020; keyakinan sedang
+28,2022,116.717445,-1.142844,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2020 dan 2025; keyakinan sedang
+29,2022,116.691928,-1.142934,1,Vegetasi,sedang,Esri Wayback: vegetasi rapat; hanya citra 2020; keyakinan sedang
+30,2022,116.709808,-1.143384,1,Vegetasi,rendah,Esri Wayback: semak; hanya citra 2020; keyakinan rendah
+31,2022,116.709988,-1.143923,2,Lahan Terbuka,rendah,Esri Wayback: bercak tanah terang bercampur rumput; hanya citra 2020; keyakinan rendah
+32,2022,116.712863,-1.145001,1,Vegetasi,ragu,Esri Wayback: rumput di antara pohon dekat jalur tanah; hanya citra 2020; keyakinan ragu
+33,2022,116.70891,-1.146348,,,rendah,"Esri Wayback: 2020 permukaan ungu-gelap (bekas terbakar/vegetasi kemerahan?), 2025 badan air; tidak bisa dipastikan; keyakinan rendah"
+34,2022,116.70864,-1.146618,,,rendah,"Esri Wayback: 2020 permukaan ungu-gelap (bekas terbakar/vegetasi kemerahan?), 2025 badan air; tidak bisa dipastikan; keyakinan rendah"
+35,2022,116.722118,-1.147247,2,Lahan Terbuka,rendah,Esri Wayback: tanah terbuka kemerahan bercampur rumput (2020) dan tanah dibuka (2025); keyakinan rendah
+36,2022,116.712773,-1.147606,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat di 2020 dan 2025; keyakinan yakin
+37,2022,116.721848,-1.148055,3,Lahan Terbangun,sedang,Esri Wayback: jalan beton sudah ada di 2020 dan 2025; keyakinan sedang
+38,2022,116.721578,-1.148684,1,Vegetasi,rendah,Esri Wayback: kebun di 2020; di 2025 sudah fondasi/pelat beton; kondisi 2022 tidak diketahui; keyakinan rendah
+39,2022,116.689861,-1.148774,1,Vegetasi,rendah,Esri Wayback: kebun di 2020; di 2025 tanah dibuka; keyakinan rendah
+40,2022,116.728317,-1.148864,1,Vegetasi,rendah,Esri Wayback: hutan di 2020; di 2025-05 tanah dibuka; keyakinan rendah
+41,2022,116.722387,-1.148953,1,Vegetasi,rendah,Esri Wayback: kebun di 2020; di 2025 bangunan berderet; keyakinan rendah
+42,2022,116.721219,-1.149313,3,Lahan Terbangun,sedang,Esri Wayback: atap rumah merah di 2020 dan 2025; keyakinan sedang
+43,2022,116.697948,-1.149403,1,Vegetasi,rendah,Esri Wayback: hutan di 2020; di 2025 semak/tanah dibuka; keyakinan rendah
+44,2022,116.721668,-1.149672,2,Lahan Terbuka,rendah,Esri Wayback: tepi kolam berupa tanah terbuka + vegetasi (2020); rumput di 2025; keyakinan rendah
+45,2022,116.715469,-1.150121,2,Lahan Terbuka,rendah,Esri Wayback: halaman tanah terbuka di 2020; di 2025 bangunan/struktur; keyakinan rendah
+46,2022,116.716727,-1.150391,3,Lahan Terbangun,yakin,Esri Wayback: jalan beton di 2020 dan 2025; keyakinan yakin
+47,2022,116.706933,-1.150571,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2020 dan 2025; keyakinan sedang
+48,2022,116.716367,-1.150571,1,Vegetasi,rendah,Esri Wayback: rumput di 2020; di 2025 tepi area dibuka; keyakinan rendah
+49,2022,116.71439,-1.15084,2,Lahan Terbuka,ragu,"Esri Wayback: lapangan kerikil/tanah dipadatkan abu-abu (2020, 2025); bisa juga perkerasan; keyakinan ragu"
+50,2022,116.724274,-1.15084,2,Lahan Terbuka,rendah,Esri Wayback: tepi jalan tanah + rumput di 2020; diperkeras di 2025; keyakinan rendah
+51,2022,116.706753,-1.15102,1,Vegetasi,rendah,Esri Wayback: tepi kebun/hutan di 2020; di 2025 bangunan atap biru; keyakinan rendah
+52,2022,116.713941,-1.15102,2,Lahan Terbuka,ragu,"Esri Wayback: lapangan kerikil abu-abu (2020, 2025); keyakinan ragu"
+53,2022,116.71439,-1.151199,2,Lahan Terbuka,rendah,Esri Wayback: tepi lapangan kerikil/tanah oranye di 2020; keyakinan rendah
+54,2022,116.706843,-1.151379,1,Vegetasi,rendah,Esri Wayback: sawit muda + tanah di 2020; di 2025 barak/kontainer; keyakinan rendah
+55,2022,116.707202,-1.151379,1,Vegetasi,rendah,Esri Wayback: vegetasi di 2020; di 2025 barak/kontainer; keyakinan rendah
+56,2022,116.706933,-1.151828,1,Vegetasi,sedang,Esri Wayback: sawit di 2020 dan 2025; keyakinan sedang
+57,2022,116.733528,-1.151918,2,Lahan Terbuka,ragu,Esri Wayback: tanah gelap basah/bekas terbakar di 2019 dan 2023-04; keyakinan ragu
+58,2022,116.721039,-1.152008,2,Lahan Terbuka,rendah,Esri Wayback: tanah kering terbuka di 2020; rumput di 2025; keyakinan rendah
+59,2022,116.722028,-1.152008,2,Lahan Terbuka,rendah,Esri Wayback: tanah terbuka di 2020; rumput di 2025; keyakinan rendah
+60,2022,116.692197,-1.152457,1,Vegetasi,sedang,Esri Wayback: sawit/vegetasi di 2020 dan 2025; keyakinan sedang
+61,2022,116.73263,-1.152816,1,Vegetasi,ragu,Esri Wayback: hutan di 2019; 2023-04 tepi hutan dekat lahan yang baru dibuka; keyakinan ragu
+62,2022,116.719871,-1.153176,2,Lahan Terbuka,rendah,Esri Wayback: tanah terbuka di 2020; 2025 gelap/vegetasi; keyakinan rendah
+63,2022,116.70289,-1.153895,2,Lahan Terbuka,sedang,"Esri Wayback: tepi jalan tanah (2020), tanah dibuka (2025); keyakinan sedang"
+64,2022,116.734427,-1.154074,2,Lahan Terbuka,sedang,"Esri Wayback: tanah dipadatkan dekat persimpangan (2019, 2023-04); keyakinan sedang"
+65,2022,116.693815,-1.154613,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2020 dan 2025; keyakinan sedang
+66,2022,116.682134,-1.154793,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat di 2020 dan 2025; keyakinan yakin
+67,2022,116.699475,-1.156859,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2020 dan 2025; keyakinan sedang
+68,2022,116.699026,-1.159195,2,Lahan Terbuka,ragu,Esri Wayback: bahu jalan tanah oranye di tepi sawit (2020); tanah di 2025; keyakinan ragu
+69,2022,116.692467,-1.159285,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+70,2022,116.704237,-1.160273,1,Vegetasi,rendah,Esri Wayback: sawit di 2020; di 2025 lahan diratakan; keyakinan rendah
+71,2022,116.730024,-1.161351,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2025; keyakinan sedang
+72,2022,116.702261,-1.161441,1,Vegetasi,sedang,"Esri Wayback: hutan di 2020, rumput di 2025; keyakinan sedang"
+73,2022,116.692467,-1.161621,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2020 dan 2025; keyakinan sedang
+74,2022,116.711605,-1.162429,1,Vegetasi,rendah,Esri Wayback: semak di 2020; di 2025 tepi perkerasan landasan; keyakinan rendah
+75,2022,116.701362,-1.163148,1,Vegetasi,sedang,"Esri Wayback: vegetasi di 2020, rumput di 2025; keyakinan sedang"
+76,2022,116.705585,-1.163327,1,Vegetasi,sedang,"Esri Wayback: sawit di 2020, rumput di 2025; keyakinan sedang"
+77,2022,116.700104,-1.165663,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2023-04; keyakinan sedang
+78,2022,116.714301,-1.16737,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2023-04; keyakinan sedang
+79,2022,116.700284,-1.168448,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2023-04; keyakinan sedang
+80,2022,116.705046,-1.168808,2,Lahan Terbuka,ragu,Esri Wayback: jalur tanah sempit di antara blok kebun; campuran; keyakinan ragu
+81,2022,116.722028,-1.17312,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2023-04; keyakinan sedang
+82,2022,116.717984,-1.173928,2,Lahan Terbuka,rendah,Esri Wayback: hutan di 2020; di 2023-04 sudah tanah dibuka; waktu pembukaan tidak diketahui; keyakinan rendah
+83,2022,116.734966,-1.174018,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2023-04; keyakinan sedang
+84,2022,116.722118,-1.175366,1,Vegetasi,sedang,Esri Wayback: vegetasi/rumput di 2019 dan 2023-04; keyakinan sedang
+85,2022,116.72688,-1.176534,1,Vegetasi,ragu,Esri Wayback: 2019 tanah coklat terbuka; 2023-04 semak/rumput tumbuh kembali; keyakinan ragu
+86,2022,116.733528,-1.177162,,,sedang,Esri Wayback: badan air di 2019 dan 2023-04; kelas air tidak tersedia; keyakinan sedang
+87,2022,116.723825,-1.179408,1,Vegetasi,sedang,Esri Wayback: vegetasi di 2019 dan 2023-04; keyakinan sedang
+88,2022,116.733618,-1.180666,1,Vegetasi,ragu,Esri Wayback: semak dengan bercak gelap di 2023-04; keyakinan ragu
+89,2022,116.726071,-1.184799,1,Vegetasi,sedang,Esri Wayback: rumput/semak di 2019 dan 2023-04; keyakinan sedang
+90,2022,116.724004,-1.185517,1,Vegetasi,ragu,Esri Wayback: 2019 rumput kering; 2023-04 kebun muda dan rumput; keyakinan ragu
+91,2026,116.692916,-1.131794,1,Vegetasi,rendah,"Esri Wayback: hutan; citra terbaru 2020-02-13 (2025 tidak tersedia), selisih >6 thn; keyakinan rendah"
+92,2026,116.712773,-1.136376,1,Vegetasi,sedang,Esri Wayback: vegetasi tepi sungai; kotak menyentuh air; keyakinan sedang
+93,2026,116.721758,-1.137634,1,Vegetasi,rendah,Esri Wayback: hutan tepi sungai di citra 2020; citra 2025-05 tertutup awan; keyakinan rendah
+94,2026,116.723106,-1.137814,2,Lahan Terbuka,rendah,Esri Wayback: tanah terbuka bercampur semak di citra 2020; citra 2025-05 tertutup awan; keyakinan rendah
+95,2026,116.720141,-1.138981,1,Vegetasi,yakin,Esri Wayback: tajuk pohon rapat; keyakinan yakin
+96,2026,116.721938,-1.138981,1,Vegetasi,rendah,Esri Wayback: hutan di citra 2020; citra 2025-05 tertutup awan; keyakinan rendah
+97,2026,116.689412,-1.1397,1,Vegetasi,sedang,Esri Wayback: hutan dekat sungai kecil; citra 2020; keyakinan sedang
+98,2026,116.709718,-1.13988,,,rendah,Esri Wayback: tepi air + tanah basah kemerahan; hanya citra 2020; tidak bisa dipastikan; keyakinan rendah
+99,2026,116.723645,-1.140688,2,Lahan Terbuka,rendah,"Esri Wayback: citra 2025-05 menunjukkan lahan dibuka/konstruksi (terpal biru), warna citra janggal; 2020 hutan; keyakinan rendah"
+100,2026,116.727598,-1.140868,1,Vegetasi,rendah,Esri Wayback: hutan di citra 2023-04; citra 2025-05 tertutup awan; keyakinan rendah
+101,2026,116.692826,-1.140958,1,Vegetasi,sedang,Esri Wayback: hutan/kebun rapat; citra 2020; keyakinan sedang
+102,2026,116.697499,-1.141856,1,Vegetasi,sedang,"Esri Wayback: vegetasi rapat, ada bercak tanah di dekatnya; citra 2020; keyakinan sedang"
+103,2026,116.704417,-1.141856,1,Vegetasi,rendah,Esri Wayback: semak/hutan sekunder; citra 2020; keyakinan rendah
+104,2026,116.723375,-1.142395,,,rendah,Esri Wayback: citra 2025-05 menunjukkan kolam/embung baru (air); 2020 hutan; kelas air tidak tersedia; keyakinan rendah
+105,2026,116.724813,-1.142844,1,Vegetasi,rendah,Esri Wayback: padang rumput bersemak di 2020; 2025-05 tertutup kabut/asap tipis; keyakinan rendah
+106,2026,116.718344,-1.143833,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+107,2026,116.727868,-1.143833,1,Vegetasi,rendah,Esri Wayback: semak/hutan di citra 2020; 2025-05 tertutup awan; keyakinan rendah
+108,2026,116.687525,-1.143923,1,Vegetasi,sedang,Esri Wayback: semak/hutan sekunder; citra 2020; keyakinan sedang
+109,2026,116.708011,-1.145719,2,Lahan Terbuka,rendah,Esri Wayback: persimpangan jalur tanah kupasan; campuran tanah-rumput; keyakinan rendah
+110,2026,116.72041,-1.145989,,,rendah,Esri Wayback: citra 2025-05 gelap (bayangan awan); 2020 jalur tanah setengah bervegetasi; keyakinan rendah
+111,2026,116.722657,-1.145989,2,Lahan Terbuka,rendah,Esri Wayback: tepi area konstruksi (bangunan beratap biru) di citra 2025-05; campuran dengan vegetasi; keyakinan rendah
+112,2026,116.719152,-1.146348,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+113,2026,116.71457,-1.146707,2,Lahan Terbuka,ragu,Esri Wayback: kebun sawit muda; tanah di sela tanaman tampak dominan; campuran; keyakinan ragu
+114,2026,116.691928,-1.146977,2,Lahan Terbuka,sedang,Esri Wayback: jalan tanah laterit; keyakinan sedang
+115,2026,116.727958,-1.147067,1,Vegetasi,rendah,Esri Wayback: hutan di citra 2020; 2025-05 tertutup kabut; keyakinan rendah
+116,2026,116.730024,-1.147247,,,rendah,Esri Wayback: rawa/genangan bervegetasi di 2020; 2025-05 berawan; keyakinan rendah
+117,2026,116.690221,-1.147516,3,Lahan Terbangun,yakin,Esri Wayback: jalan beton/aspal dan jalan layang; keyakinan yakin
+118,2026,116.727149,-1.147516,2,Lahan Terbuka,rendah,Esri Wayback: koridor jalan tanah lebar di citra 2025-05 (berkabut); kotak di tepi koridor; keyakinan rendah
+119,2026,116.694803,-1.147786,2,Lahan Terbuka,ragu,"Esri Wayback: lahan reklamasi, rumput jarang dan tanah; campuran; keyakinan ragu"
+120,2026,116.724723,-1.148235,3,Lahan Terbangun,yakin,Esri Wayback: atap bangunan gelap; keyakinan yakin
+121,2026,116.691209,-1.148414,3,Lahan Terbangun,yakin,Esri Wayback: jalan aspal lebar; keyakinan yakin
+122,2026,116.696061,-1.148864,3,Lahan Terbangun,sedang,Esri Wayback: jalan aspal; sebagian bahu jalan berumput; keyakinan sedang
+123,2026,116.732271,-1.149672,2,Lahan Terbuka,ragu,Esri Wayback: tanah terbuka bercampur rumput; keyakinan ragu
+124,2026,116.692826,-1.149852,1,Vegetasi,yakin,Esri Wayback: rumput di dalam simpang susun; keyakinan yakin
+125,2026,116.733978,-1.150391,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+126,2026,116.729845,-1.150571,2,Lahan Terbuka,ragu,Esri Wayback: bercak tanah terang di tengah rumput; campuran; keyakinan ragu
+127,2026,116.693905,-1.15066,3,Lahan Terbangun,ragu,Esri Wayback: tepi jalan aspal melengkung; sekitar separuh kotak rumput; keyakinan ragu
+128,2026,116.733618,-1.151738,2,Lahan Terbuka,ragu,Esri Wayback: tanah berpasir dengan semak; campuran sekitar 50/50; keyakinan ragu
+129,2026,116.700913,-1.151828,1,Vegetasi,ragu,Esri Wayback: rumput/semak jarang; keyakinan ragu
+130,2026,116.694803,-1.152008,1,Vegetasi,sedang,Esri Wayback: rumput di bawah jalan; keyakinan sedang
+131,2026,116.696061,-1.152008,1,Vegetasi,ragu,Esri Wayback: semak/rumput di tepi jalan aspal; keyakinan ragu
+132,2026,116.717266,-1.152008,1,Vegetasi,yakin,Esri Wayback: kebun/vegetasi rapat; keyakinan yakin
+133,2026,116.720231,-1.152277,,,rendah,Esri Wayback: saluran air (toska) di citra 2025-12; 2020 tanah terbuka; keyakinan rendah
+134,2026,116.733798,-1.152367,2,Lahan Terbuka,ragu,Esri Wayback: tanah terbuka dengan alur rumput; keyakinan ragu
+135,2026,116.698038,-1.152547,2,Lahan Terbuka,ragu,Esri Wayback: ujung jalur tanah oranye di tengah vegetasi; campuran; keyakinan ragu
+136,2026,116.713133,-1.152727,2,Lahan Terbuka,ragu,Esri Wayback: tanah kering kecoklatan; keyakinan ragu
+137,2026,116.72077,-1.153086,2,Lahan Terbuka,ragu,"Esri Wayback: lahan bekas dibuka, abu-coklat dengan sisa tanaman; keyakinan ragu"
+138,2026,116.701003,-1.154434,2,Lahan Terbuka,ragu,Esri Wayback: permukaan kerikil/tanah dipadatkan abu-abu di samping jalan; bisa perkerasan; keyakinan ragu
+139,2026,116.725532,-1.154793,2,Lahan Terbuka,ragu,Esri Wayback: tanah kering dengan rumput kering jarang; keyakinan ragu
+140,2026,116.72086,-1.157129,3,Lahan Terbangun,yakin,Esri Wayback: jalan aspal lebar dengan truk; keyakinan yakin
+141,2026,116.693276,-1.157398,1,Vegetasi,ragu,Esri Wayback: tepi sungai berumput; sebagian air; keyakinan ragu
+142,2026,116.710886,-1.157578,2,Lahan Terbuka,sedang,Esri Wayback: jalur tanah terbuka; keyakinan sedang
+143,2026,116.700374,-1.158117,2,Lahan Terbuka,ragu,Esri Wayback: rumput kering coklat dan tanah; keyakinan ragu
+144,2026,116.689861,-1.161441,1,Vegetasi,yakin,Esri Wayback: rumput/semak hijau; keyakinan yakin
+145,2026,116.714211,-1.16216,1,Vegetasi,sedang,Esri Wayback: rumput dengan bekas roda; keyakinan sedang
+146,2026,116.711156,-1.163238,1,Vegetasi,sedang,Esri Wayback: rumput dengan sedikit puing putih; keyakinan sedang
+147,2026,116.715558,-1.163238,1,Vegetasi,yakin,Esri Wayback: hutan rapat; keyakinan yakin
+148,2026,116.704866,-1.163327,3,Lahan Terbangun,yakin,Esri Wayback: perkerasan aspal (jalan/taxiway); keyakinan yakin
+149,2026,116.713043,-1.163687,2,Lahan Terbuka,ragu,Esri Wayback: tanah kering bercampur rumput; keyakinan ragu
+150,2026,116.690131,-1.165573,,,rendah,Esri Wayback: saluran sungai dengan vegetasi menjorok; kelas air tidak tersedia; keyakinan rendah
+151,2026,116.700464,-1.165843,1,Vegetasi,sedang,Esri Wayback: rumput; keyakinan sedang
+152,2026,116.717805,-1.166112,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+153,2026,116.698217,-1.166651,1,Vegetasi,ragu,Esri Wayback: rumput dengan bercak tanah; keyakinan ragu
+154,2026,116.72068,-1.166741,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+155,2026,116.723645,-1.167011,2,Lahan Terbuka,ragu,Esri Wayback: tanah kupasan pucat dengan jalur kendaraan di antara pohon; keyakinan ragu
+156,2026,116.691838,-1.167909,1,Vegetasi,ragu,Esri Wayback: padang rumput dekat area yang diratakan; keyakinan ragu
+157,2026,116.699565,-1.168987,2,Lahan Terbuka,sedang,Esri Wayback: koridor tanah dibuka (jalur pipa/kabel?); keyakinan sedang
+158,2026,116.717086,-1.169257,1,Vegetasi,sedang,Esri Wayback: kebun sawit di citra 2023-04; 2025-12 berawan; keyakinan sedang
+159,2026,116.723735,-1.169257,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+160,2026,116.726251,-1.169526,1,Vegetasi,yakin,Esri Wayback: kebun sawit rapat; keyakinan yakin
+161,2026,116.698577,-1.170065,2,Lahan Terbuka,yakin,Esri Wayback: jalan tanah coklat; keyakinan yakin
+162,2026,116.715738,-1.170515,1,Vegetasi,ragu,Esri Wayback: tepi hutan berbatasan tanah terbuka; vegetasi dominan; keyakinan ragu
+163,2026,116.731372,-1.170874,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+164,2026,116.719871,-1.171323,1,Vegetasi,sedang,Esri Wayback: rumput hijau; keyakinan sedang
+165,2026,116.69696,-1.171772,2,Lahan Terbuka,ragu,Esri Wayback: tanah terbuka di tepi vegetasi; keyakinan ragu
+166,2026,116.72634,-1.17285,1,Vegetasi,yakin,Esri Wayback: kebun sawit; keyakinan yakin
+167,2026,116.700733,-1.173299,1,Vegetasi,sedang,Esri Wayback: hutan di bawah kabut tipis; keyakinan sedang
+168,2026,116.699296,-1.173838,2,Lahan Terbuka,ragu,Esri Wayback: jalan tanah coklat; sekitar separuh kotak pohon; keyakinan ragu
+169,2026,116.709089,-1.174378,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+170,2026,116.716996,-1.175815,1,Vegetasi,sedang,Esri Wayback: vegetasi di tepi air; keyakinan sedang
+171,2026,116.711425,-1.176444,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+172,2026,116.699655,-1.177612,3,Lahan Terbangun,sedang,"Esri Wayback: jalur tanah (2019, 2023) menjadi jalan diperkeras abu-abu di 2025-12; keyakinan sedang"
+173,2026,116.699565,-1.177971,1,Vegetasi,ragu,Esri Wayback: jalur semak di antara saluran dan jalan diperkeras; keyakinan ragu
+174,2026,116.700554,-1.17878,1,Vegetasi,sedang,Esri Wayback: hutan di samping jalur abu-abu; keyakinan sedang
+175,2026,116.720141,-1.179858,2,Lahan Terbuka,ragu,Esri Wayback: tanjung tanah terbuka di tepi air; keyakinan ragu
+176,2026,116.71484,-1.181385,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+177,2026,116.726251,-1.181744,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+178,2026,116.720231,-1.183451,1,Vegetasi,ragu,Esri Wayback: tajuk kebun di tepi tanah terbuka dan kolam; keyakinan ragu
+179,2026,116.710886,-1.184799,1,Vegetasi,yakin,Esri Wayback: vegetasi rapat; keyakinan yakin
+180,2026,116.72688,-1.185068,2,Lahan Terbuka,sedang,Esri Wayback: jalan tanah; campuran dengan rumput; keyakinan sedang

@@ -14,6 +14,34 @@ dan Akurasi Keseluruhan di `notebooks/Orang3_Kontur_Luas_Evaluasi.ipynb` (dan ba
 | `strata_baseline.csv` | Luas tiap strata, dipakai sebagai bobot evaluasi |
 | `baseline_points.csv` | **Hasil akhir berlabel** (dibuat oleh penafsir; inilah yang dibaca notebook) |
 | `baseline_template.csv` | Contoh format awal (tidak dipakai lagi) |
+| `alat_label_baseline.html` | Alat bantu pelabelan di browser (citra Esri Wayback bertanggal + usulan label AI), ekspor `baseline_points.csv` |
+| `baseline_usulan_ai.csv` | Usulan label dari AI (Claude) beserta keyakinan dan alasan; **bukan** baseline final, tidak dibaca notebook |
+
+> **Status `baseline_points.csv` saat ini (14-12-2026):** 171 dari 180 titik diberi label langsung dari usulan AI
+> (Claude, dari citra Esri Wayback) dan **belum diverifikasi manual**. Sembilan titik dikosongkan (air atau tidak bisa
+> ditafsirkan). Untuk menggantinya dengan label terverifikasi: buka `alat_label_baseline.html`, cek titik-titiknya,
+> ekspor, timpa file ini, lalu jalankan ulang notebook Orang 1 → 2 → 3 → ML.
+
+## Alat bantu: `alat_label_baseline.html` (opsional, pengganti/pelengkap Google Earth Pro)
+
+1. Buka file ini dengan klik ganda di browser (perlu internet untuk peta dan citra).
+2. Tiap titik ditampilkan di atas **Esri World Imagery Wayback** dengan kotak magenta 10×10 m. Tombol tanggal memilih
+   versi citra (tanggal akuisisi asli); yang bertepi magenta paling dekat dengan tanggal Sentinel-2.
+3. Kotak bergaris magenta di panel kanan berisi **usulan label dari AI** (Claude), hasil membaca potongan citra yang sama,
+   tanpa melihat strata maupun peta segmentasi. Usulan ini **wajib dicek manusia**. Prioritaskan yang berkeyakinan `rendah`/`ragu`.
+4. Tekan `1`/`2`/`3` untuk memilih label (otomatis tercatat sudah diverifikasi), `0` bila tidak bisa ditafsirkan,
+   atau `Enter` untuk menerima usulan AI. Progres tersimpan di browser.
+5. Klik **Ekspor baseline_points.csv** lalu simpan ke folder ini. Hanya titik yang sudah diverifikasi yang diekspor
+   berlabel; sisanya label kosong sehingga diabaikan notebook. Kolom `notes` mencatat sumber, keyakinan, dan apakah
+   usulan AI diterima atau dikoreksi. Ini berguna untuk lampiran penggunaan AI di laporan.
+
+**Keterbatasan citra Esri di AOI ini** (cek di Google Earth Pro untuk titik yang ragu):
+- Tahun 2022: tidak ada citra di sekitar 28-11-2022. Yang tersedia hanya 2019-01, 2019-02, 2020-02, 2020-04, sebagian
+  2023-04-09, dan 2025. Banyak titik berubah dari kebun/hutan (2020) menjadi konstruksi (2025), sehingga kondisi
+  November 2022 tidak bisa dipastikan. Gunakan *Historical Imagery* Google Earth yang tanggalnya lebih rapat.
+- Tahun 2026: citra terbaru 2025-12-04 (WorldView-3, sekitar 11 bulan sebelum Sentinel-2). Bagian utara AOI hanya punya
+  citra 2025-05-06 yang banyak tertutup awan, atau citra 2020.
+- Atribusi citra: *Esri, Vantor/Maxar, Earthstar Geographics — World Imagery Wayback*.
 
 ## Cara mengisi label
 

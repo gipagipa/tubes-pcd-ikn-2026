@@ -1,0 +1,13 @@
+Selisih,Metrik,Nilai,SK 95 % bawah,SK 95 % atas,Nyata?
+RF-2 − RF-1,Akurasi Keseluruhan,0.0409,-0.0351,0.117,tidak (selang memuat 0)
+RF-2 − RF-1,Rerata IoU terbuka & terbangun,-0.012,-0.0705,0.0463,tidak (selang memuat 0)
+RF-4 − RF-3,Akurasi Keseluruhan,-0.0234,-0.0643,0.0234,tidak (selang memuat 0)
+RF-4 − RF-3,Rerata IoU terbuka & terbangun,-0.0761,-0.1846,-0.004,ya
+RF-4 − RF-1,Akurasi Keseluruhan,0.0702,-0.0058,0.1404,tidak (selang memuat 0)
+RF-4 − RF-1,Rerata IoU terbuka & terbangun,-0.0018,-0.0609,0.054,tidak (selang memuat 0)
+RF-4 − M1,Akurasi Keseluruhan,0.2222,0.1287,0.3158,ya
+RF-4 − M1,Rerata IoU terbuka & terbangun,-0.0572,-0.132,0.0188,tidak (selang memuat 0)
+RF-4 − M2,Akurasi Keseluruhan,0.1228,0.0292,0.2224,ya
+RF-4 − M2,Rerata IoU terbuka & terbangun,-0.1602,-0.2392,-0.082,ya
+RF-4 − M3,Akurasi Keseluruhan,0.1345,0.0351,0.2339,ya
+RF-4 − M3,Rerata IoU terbuka & terbangun,-0.1522,-0.2292,-0.0742,ya

@@ -1,0 +1,7 @@
+Selisih,Metrik,Nilai,SK 95 % bawah,SK 95 % atas,Nyata?
+M3 − M1,Akurasi Keseluruhan,0.0877,0.0409,0.1404,ya
+M3 − M1,Rerata IoU terbuka & terbangun,0.095,0.0397,0.1529,ya
+M3 − M2,Akurasi Keseluruhan,-0.0117,-0.0468,0.0177,tidak (selang memuat 0)
+M3 − M2,Rerata IoU terbuka & terbangun,-0.008,-0.0459,0.0308,tidak (selang memuat 0)
+M2 − M1,Akurasi Keseluruhan,0.0994,0.0526,0.1462,ya
+M2 − M1,Rerata IoU terbuka & terbangun,0.103,0.0464,0.1572,ya
