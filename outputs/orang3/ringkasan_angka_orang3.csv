@@ -1,14 +1,14 @@
 ,Nilai
-Metode final,M2 — Spektral Kemerahan
-Titik baseline berlabel,171
+Metode final,M3 — Kemerahan + GLCM
+Titik baseline berlabel,170
 "Area pembanding (valid 2022 & 2026, ha)",2206.08
 Kode rantai vs OpenCV (objek tidak cocok),0
 Metrik vs scikit-learn (selisih maks.),7.771561172376096e-16
-Vegetasi 2022 → 2026 (ha),2091.39 → 1318.02 (-773.37)
-Lahan Terbuka 2022 → 2026 (ha),89.49 → 655.51 (+566.02)
-Lahan Terbangun 2022 → 2026 (ha),25.20 → 232.55 (+207.35)
-Vegetasi → Lahan Terbuka (ha),602.69
-Vegetasi → Lahan Terbangun (ha),199.21
-M1 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.427 / 0.221 / 0.103
-M2 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.526 / 0.380 / 0.149
-M3 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.515 / 0.360 / 0.154
+Vegetasi 2022 → 2026 (ha),2091.45 → 1316.19 (-775.26)
+Lahan Terbuka 2022 → 2026 (ha),72.81 → 572.40 (+499.59)
+Lahan Terbangun 2022 → 2026 (ha),41.82 → 317.49 (+275.67)
+Vegetasi → Lahan Terbuka (ha),531.46
+Vegetasi → Lahan Terbangun (ha),272.51
+M1 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.465 / 0.158 / 0.247
+M2 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.571 / 0.364 / 0.293
+M3 Akurasi Keseluruhan / IoU terbuka / IoU terbangun,0.582 / 0.353 / 0.356

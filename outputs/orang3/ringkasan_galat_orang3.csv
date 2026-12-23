@@ -1,0 +1,10 @@
+Metode,Tahap,Titik,di tepi objek
+M1,Tahap 4a – ambang NDVI (vegetasi ↔ non-vegetasi),54,43
+M1,Tahap 4b – skor pemisah (terbuka ↔ terbangun),37,20
+M1,benar,79,26
+M2,Tahap 4a – ambang NDVI (vegetasi ↔ non-vegetasi),49,37
+M2,Tahap 4b – skor pemisah (terbuka ↔ terbangun),24,19
+M2,benar,97,37
+M3,Tahap 4a – ambang NDVI (vegetasi ↔ non-vegetasi),49,37
+M3,Tahap 4b – skor pemisah (terbuka ↔ terbangun),22,15
+M3,benar,99,41
