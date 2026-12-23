@@ -1,11 +1,11 @@
 ,Nilai
 Mode label,baseline
-Jumlah sampel (2022 / 2026),87 / 84
+Jumlah sampel (2022 / 2026),83 / 87
 Pembagian data,"5 fold StratifiedGroupKFold, blok 600 m, buffer 40 m"
 Parameter RF,"500 pohon, max_features=sqrt, min_samples_leaf=1, class_weight=balanced_subsample"
-Akurasi RF-4 — pembagian acak,0.6842
-Akurasi RF-4 — pembagian per blok,0.6491
-Rerata IoU terbuka & terbangun RF-4 (blok),0.1045
+Akurasi RF-4 — pembagian acak,0.6529
+Akurasi RF-4 — pembagian per blok,0.5824
+Rerata IoU terbuka & terbangun RF-4 (blok),0.1628
 Kelompok fitur terpenting,Kemerahan
-RF-4: Δ terbangun / Δ terbuka / Δ vegetasi 2022→2026 (ha),+3.88 / +317.46 / -321.34
-M2: Δ terbangun / Δ terbuka / Δ vegetasi 2022→2026 (ha),+207.35 / +566.02 / -773.37
+RF-4: Δ terbangun / Δ terbuka / Δ vegetasi 2022→2026 (ha),+118.04 / +403.30 / -521.34
+M3: Δ terbangun / Δ terbuka / Δ vegetasi 2022→2026 (ha),+275.67 / +499.59 / -775.26
