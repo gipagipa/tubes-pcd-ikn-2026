@@ -1,5 +1,5 @@
 tahun,kelas,jumlah_objek,total_luas_ha,median_luas_ha,median_kekompakan,median_eksentrisitas,median_soliditas,rerata_ndbi,rerata_kemerahan,rerata_glcm_contrast,rerata_glcm_homogeneity
-2022,Lahan Terbangun,66,31.97,0.275,0.736,0.831,0.873,-0.009,0.06,3.054,0.671
-2022,Lahan Terbuka,83,96.01,0.27,0.734,0.858,0.882,0.068,0.218,3.164,0.601
-2026,Lahan Terbangun,162,254.66,0.3,0.698,0.83,0.838,0.057,0.069,2.278,0.666
-2026,Lahan Terbuka,156,684.55,0.69,0.623,0.857,0.838,0.13,0.198,2.639,0.609
+2022,Lahan Terbangun,55,50.12,0.29,0.676,0.867,0.848,-0.041,0.096,4.345,0.568
+2022,Lahan Terbuka,94,78.46,0.31,0.744,0.85,0.875,0.081,0.211,2.058,0.65
+2026,Lahan Terbangun,158,327.63,0.37,0.699,0.836,0.857,0.07,0.124,4.029,0.539
+2026,Lahan Terbuka,197,613.5,0.57,0.621,0.825,0.829,0.115,0.182,1.736,0.668
